@@ -1,3 +1,4 @@
+
 'use client';
 
 import Image from 'next/image';
@@ -47,7 +48,7 @@ export default function Home() {
       </section>
 
       {/* About Section */}
-      <section className="container">
+      <section className="container py-16 md:py-24">
         <div className="grid items-center gap-12 md:grid-cols-2 md:gap-20">
           <div className="order-2 md:order-1">
             <h2 className="font-headline text-4xl font-bold text-primary">
@@ -124,7 +125,7 @@ export default function Home() {
       </section>
 
       {/* Testimonials Section */}
-      <section className="container pb-20 md:pb-28">
+      <section className="container py-20 md:py-28">
         <div className="mb-16 text-center">
           <h2 className="font-headline text-4xl font-bold">What Our Customers Say</h2>
           <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">
