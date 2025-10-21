@@ -1,5 +1,4 @@
 import { GalleryGrid } from '@/components/gallery/gallery-grid';
-import { GalleryUploader } from '@/components/gallery/uploader';
 
 export default function GalleryPage() {
   return (
@@ -15,16 +14,6 @@ export default function GalleryPage() {
         </div>
 
         <GalleryGrid />
-
-        <div className="mt-24 rounded-lg border bg-card p-8 shadow-sm">
-           <h2 className="font-headline text-3xl font-bold">Upload Your Dessert Photo</h2>
-            <p className="mt-2 text-muted-foreground">
-              Have a photo of a new dessert? Use our AI tool to check if it meets our quality standards for the website.
-            </p>
-            <div className="mt-6">
-              <GalleryUploader />
-            </div>
-        </div>
       </div>
     </div>
   );
