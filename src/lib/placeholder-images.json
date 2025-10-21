@@ -1,3 +1,76 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "A beautiful arrangement of Algerian sweets.",
+      "imageUrl": "https://images.unsplash.com/photo-1720415247385-a8b038c708ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhbGdlcmlhbiUyMHN3ZWV0c3xlbnwwfHx8fDE3NjEwMzI5NjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "algerian sweets"
+    },
+    {
+      "id": "hero-2",
+      "description": "Close-up of a perfectly crafted dessert.",
+      "imageUrl": "https://images.unsplash.com/photo-1748185689409-e2cbe764d644?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkZXNzZXJ0JTIwY2xvc2V1cHxlbnwwfHx8fDE3NjEwMzI5NjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dessert closeup"
+    },
+    {
+      "id": "hero-3",
+      "description": "A festive platter of traditional pastries.",
+      "imageUrl": "https://images.unsplash.com/photo-1576878162230-bf9d9313725b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwYXN0cnklMjBwbGF0dGVyfGVufDB8fHx8MTc2MTAzMjk2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pastry platter"
+    },
+    {
+      "id": "about-chef",
+      "description": "Portrait of the talented pastry chef.",
+      "imageUrl": "https://images.unsplash.com/photo-1611657366409-55549160be82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjaGVmJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzYwOTc1NDU2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chef portrait"
+    },
+    {
+      "id": "dessert-1",
+      "description": "Makrout el Louse, almond-based cookies.",
+      "imageUrl": "https://images.unsplash.com/photo-1554298377-9e4df6fd965c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbG1vbmQlMjBjb29raWVzfGVufDB8fHx8MTc2MTAzMjk2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "almond cookies"
+    },
+    {
+      "id": "dessert-2",
+      "description": "Classic Algerian Baklava with honey and nuts.",
+      "imageUrl": "https://images.unsplash.com/photo-1598110750624-207050c4f28c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYWtsYXZhfGVufDB8fHx8MTc2MTAzMjk2NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "baklava"
+    },
+    {
+      "id": "dessert-3",
+      "description": "Tcharek, elegant crescent-shaped pastries.",
+      "imageUrl": "https://images.unsplash.com/photo-1723910065937-423711621b02?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjcmVzY2VudCUyMHBhc3RyaWVzfGVufDB8fHx8MTc2MTAzMjk2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "crescent pastries"
+    },
+    {
+      "id": "dessert-4",
+      "description": "Kalb el Louz, a sweet semolina and almond cake.",
+      "imageUrl": "https://images.unsplash.com/photo-1685457955974-af373f2d5236?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzZW1vbGluYSUyMGNha2V8ZW58MHx8fHwxNzYxMDMyOTY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "semolina cake"
+    },
+    {
+      "id": "dessert-5",
+      "description": "Zlabia, a sweet and crispy fried dessert.",
+      "imageUrl": "https://images.unsplash.com/photo-1707387312941-ac872ffde2c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmcmllZCUyMGRlc3NlcnR8ZW58MHx8fHwxNzYxMDMyOTY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fried dessert"
+    },
+    {
+      "id": "dessert-6",
+      "description": "Ghribia, delicate shortbread cookies.",
+      "imageUrl": "https://images.unsplash.com/photo-1601318907950-778691dabde7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzaG9ydGJyZWFkJTIwY29va2llc3xlbnwwfHx8fDE3NjEwMzI5NjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shortbread cookies"
+    },
+    {
+      "id": "dessert-7",
+      "description": "Tamina, a sweet toasted semolina pudding.",
+      "imageUrl": "https://images.unsplash.com/photo-1728994062543-74a1dc2c9392?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzZW1vbGluYSUyMHB1ZGRpbmd8ZW58MHx8fHwxNzYwOTc2MDUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "semolina pudding"
+    },
+    {
+      "id": "dessert-8",
+      "description": "M'chewek, almond paste cookies with pistachios.",
+      "imageUrl": "https://images.unsplash.com/photo-1608455362846-c08608c2d5ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhbG1vbmQlMjBwYXN0ZSUyMGNvb2tpZXN8ZW58MHx8fHwxNzYxMDMyOTY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "almond paste cookies"
+    }
+  ]
 }
