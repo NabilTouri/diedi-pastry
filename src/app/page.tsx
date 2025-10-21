@@ -28,7 +28,7 @@ export default function Home() {
   return (
     <div className="flex flex-col animate-in fade-in duration-500">
       {/* Hero Section */}
-      <section className="relative h-[60vh] w-full md:h-[80vh]">
+      <section className="relative h-[60vh] w-full md:h-[85vh]">
         <Carousel
           className="h-full w-full"
           plugins={[Autoplay({ delay: 5000, stopOnInteraction: true })]}
@@ -51,12 +51,12 @@ export default function Home() {
           <CarouselPrevious className="left-4" />
           <CarouselNext className="right-4" />
         </Carousel>
-        <div className="absolute inset-0 bg-black/40" />
-        <div className="absolute inset-0 flex flex-col items-center justify-center text-center text-white">
-          <h1 className="font-headline text-5xl font-bold md:text-7xl">
+        <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-black/20" />
+        <div className="absolute inset-0 flex flex-col items-center justify-center px-4 text-center text-white">
+          <h1 className="font-headline text-5xl font-bold !leading-tight drop-shadow-md md:text-7xl">
             A Taste of Tradition
           </h1>
-          <p className="mt-4 max-w-2xl text-lg md:text-xl">
+          <p className="mt-4 max-w-2xl text-lg drop-shadow-sm md:text-xl">
             Discover the rich heritage of Algerian sweets, handcrafted with passion.
           </p>
           <Button asChild className="mt-8" size="lg">
@@ -68,13 +68,13 @@ export default function Home() {
       </section>
 
       {/* About Section */}
-      <section className="container py-16 md:py-24">
-        <div className="grid items-center gap-12 md:grid-cols-2">
+      <section className="container py-20 md:py-32">
+        <div className="grid items-center gap-16 md:grid-cols-2">
           <div className="order-2 md:order-1">
             <h2 className="font-headline text-4xl font-bold text-primary">
               From Algeria, With Love
             </h2>
-            <p className="mt-4 text-lg text-muted-foreground">
+            <p className="mt-6 text-lg text-muted-foreground">
               Our founder, a mother with a deep-rooted passion for her heritage, brings the authentic flavors of traditional Algerian desserts to your table. Each pastry is a story, a memory, and a piece of home, made from cherished family recipes passed down through generations.
             </p>
             <Button asChild variant="link" className="mt-4 px-0 text-lg">
@@ -99,11 +99,11 @@ export default function Home() {
       </section>
 
       {/* Gallery Preview Section */}
-      <section className="bg-secondary py-16 md:py-24">
+      <section className="bg-secondary py-20 md:py-32">
         <div className="container">
-          <div className="mb-12 text-center">
+          <div className="mb-16 text-center">
             <h2 className="font-headline text-4xl font-bold">Our Specialties</h2>
-            <p className="mx-auto mt-2 max-w-2xl text-lg text-muted-foreground">
+            <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">
               A glimpse into our collection of handcrafted Algerian delights.
             </p>
           </div>
@@ -113,29 +113,31 @@ export default function Home() {
                 (img) => img.id === dessert.imageId
               );
               return (
-                <Card key={dessert.id} className="overflow-hidden">
+                <Card key={dessert.id} className="overflow-hidden shadow-md transition-shadow duration-300 hover:shadow-xl">
                   <CardContent className="p-0">
                     {image && (
-                      <Image
-                        src={image.imageUrl}
-                        alt={dessert.name}
-                        width={600}
-                        height={400}
-                        className="aspect-video w-full object-cover transition-transform duration-300 hover:scale-105"
-                        data-ai-hint={image.imageHint}
-                      />
+                      <div className="overflow-hidden">
+                        <Image
+                          src={image.imageUrl}
+                          alt={dessert.name}
+                          width={600}
+                          height={400}
+                          className="aspect-video w-full object-cover transition-transform duration-300 hover:scale-105"
+                          data-ai-hint={image.imageHint}
+                        />
+                      </div>
                     )}
-                    <div className="p-4">
+                    <div className="p-6">
                       <h3 className="font-headline text-xl font-bold">{dessert.name}</h3>
-                      <p className="mt-1 text-sm text-muted-foreground">{dessert.description}</p>
+                      <p className="mt-2 text-sm text-muted-foreground">{dessert.description}</p>
                     </div>
                   </CardContent>
                 </Card>
               );
             })}
           </div>
-          <div className="mt-12 text-center">
-            <Button asChild size="lg" variant="outline">
+          <div className="mt-16 text-center">
+            <Button asChild size="lg">
               <Link href="/gallery">View Full Gallery</Link>
             </Button>
           </div>
@@ -143,16 +145,16 @@ export default function Home() {
       </section>
 
       {/* Testimonials Section */}
-      <section className="container py-16 md:py-24">
-        <div className="mb-12 text-center">
+      <section className="container py-20 md:py-32">
+        <div className="mb-16 text-center">
           <h2 className="font-headline text-4xl font-bold">What Our Customers Say</h2>
-          <p className="mx-auto mt-2 max-w-2xl text-lg text-muted-foreground">
+          <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">
             We are proud to share the sweet words from our community.
           </p>
         </div>
         <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
           {testimonials.map((testimonial) => (
-            <Card key={testimonial.id}>
+            <Card key={testimonial.id} className="flex flex-col">
               <CardHeader>
                 <div className="flex items-center">
                   {[...Array(5)].map((_, i) => (
@@ -160,9 +162,9 @@ export default function Home() {
                   ))}
                 </div>
               </CardHeader>
-              <CardContent>
+              <CardContent className="flex-grow">
                 <p className="text-lg italic text-foreground">"{testimonial.quote}"</p>
-                <p className="mt-4 font-bold text-primary">- {testimonial.name}</p>
+                <p className="mt-6 font-bold text-primary">- {testimonial.name}</p>
               </CardContent>
             </Card>
           ))}

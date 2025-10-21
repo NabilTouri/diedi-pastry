@@ -9,7 +9,7 @@ export function GalleryGrid() {
       {desserts.map((dessert) => {
         const image = PlaceHolderImages.find((img) => img.id === dessert.imageId);
         return (
-          <Card key={dessert.id} className="group overflow-hidden">
+          <Card key={dessert.id} className="group overflow-hidden shadow-md transition-shadow duration-300 hover:shadow-xl">
             <CardContent className="p-0">
               {image && (
                 <div className="aspect-video overflow-hidden">
@@ -23,9 +23,9 @@ export function GalleryGrid() {
                   />
                 </div>
               )}
-              <div className="p-4">
+              <div className="p-6">
                 <h3 className="font-headline text-xl font-bold">{dessert.name}</h3>
-                <p className="mt-1 text-sm text-muted-foreground">{dessert.description}</p>
+                <p className="mt-2 text-sm text-muted-foreground">{dessert.description}</p>
               </div>
             </CardContent>
           </Card>

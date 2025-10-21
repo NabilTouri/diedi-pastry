@@ -86,9 +86,9 @@ export default function ContactPage() {
 
   return (
     <div className="animate-in fade-in duration-500">
-      <div className="container py-16 md:py-24">
+      <div className="container py-20 md:py-24">
         <div className="mx-auto max-w-4xl">
-          <div className="mb-12 text-center">
+          <div className="mb-16 text-center">
             <h1 className="font-headline text-5xl font-bold text-primary">
               Place Your Order
             </h1>
@@ -97,10 +97,10 @@ export default function ContactPage() {
             </p>
           </div>
 
-          <div className="rounded-lg border bg-card p-8 shadow-sm">
+          <div className="rounded-lg border bg-card p-8 shadow-lg">
             <Form {...form}>
-              <form action={dispatch} className="space-y-6">
-                <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+              <form action={dispatch} className="space-y-8">
+                <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
                   <FormField
                     control={form.control}
                     name="name"
@@ -141,7 +141,7 @@ export default function ContactPage() {
                       </FormItem>
                     )}
                   />
-                <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+                <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
                   <FormField
                     control={form.control}
                     name="dessert"

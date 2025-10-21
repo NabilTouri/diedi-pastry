@@ -6,7 +6,7 @@ const aboutChefImage = PlaceHolderImages.find((img) => img.id === 'about-chef');
 export default function AboutPage() {
   return (
     <div className="animate-in fade-in duration-500">
-      <div className="container py-16 md:py-24">
+      <div className="container py-20 md:py-24">
         <div className="mx-auto max-w-4xl">
           <h1 className="text-center font-headline text-5xl font-bold text-primary">
             Our Culinary Heart
@@ -15,7 +15,7 @@ export default function AboutPage() {
             The story behind every sweet creation.
           </p>
 
-          <div className="mt-12 grid grid-cols-1 items-start gap-12 md:grid-cols-3">
+          <div className="mt-16 grid grid-cols-1 items-start gap-16 md:grid-cols-3">
             <div className="md:col-span-1">
               {aboutChefImage && (
                 <Image
