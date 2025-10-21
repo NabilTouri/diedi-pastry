@@ -2,8 +2,8 @@ import { GalleryGrid } from '@/components/gallery/gallery-grid';
 
 export default function GalleryPage() {
   return (
-    <div className="animate-in fade-in duration-500">
-      <div className="container py-20 md:py-24">
+    <div className="animate-fade-in">
+      <div className="container py-20 md:py-28">
         <div className="mb-16 text-center">
           <h1 className="font-headline text-5xl font-bold text-primary">
             Our Sweet Creations

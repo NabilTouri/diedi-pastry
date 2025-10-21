@@ -24,7 +24,7 @@ export function GalleryGrid() {
                 </div>
               )}
               <div className="p-6">
-                <h3 className="font-headline text-xl font-bold">{dessert.name}</h3>
+                <h3 className="text-xl font-bold">{dessert.name}</h3>
                 <p className="mt-2 text-sm text-muted-foreground">{dessert.description}</p>
               </div>
             </CardContent>

@@ -2,56 +2,35 @@
 
 import Image from 'next/image';
 import Link from 'next/link';
-import Autoplay from 'embla-carousel-autoplay';
 import { ArrowRight, Star } from 'lucide-react';
 
-import {
-  Carousel,
-  CarouselContent,
-  CarouselItem,
-  CarouselNext,
-  CarouselPrevious,
-} from '@/components/ui/carousel';
 import { Button } from '@/components/ui/button';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Card, CardContent } from '@/components/ui/card';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { desserts } from '@/data/desserts';
 import { testimonials } from '@/data/testimonials';
 
-const heroImageIds = ['hero-1', 'hero-2', 'hero-3'];
-const heroImages = PlaceHolderImages.filter((img) => heroImageIds.includes(img.id));
-
-const galleryPreviewDesserts = desserts.slice(0, 4);
+const heroImage = PlaceHolderImages.find((img) => img.id === 'hero-1');
 const aboutChefImage = PlaceHolderImages.find((img) => img.id === 'about-chef');
+const galleryPreviewDesserts = desserts.slice(0, 4);
+
 
 export default function Home() {
   return (
-    <div className="flex flex-col animate-in fade-in duration-500">
+    <div className="flex animate-in flex-col gap-16 fade-in duration-500 md:gap-24">
       {/* Hero Section */}
-      <section className="relative h-[60vh] w-full md:h-[85vh]">
-        <Carousel
-          className="h-full w-full"
-          plugins={[Autoplay({ delay: 5000, stopOnInteraction: true })]}
-          opts={{ loop: true }}
-        >
-          <CarouselContent>
-            {heroImages.map((image) => (
-              <CarouselItem key={image.id}>
-                <Image
-                  src={image.imageUrl}
-                  alt={image.description}
-                  fill
-                  className="object-cover"
-                  priority={heroImages.indexOf(image) === 0}
-                  data-ai-hint={image.imageHint}
-                />
-              </CarouselItem>
-            ))}
-          </CarouselContent>
-          <CarouselPrevious className="left-4" />
-          <CarouselNext className="right-4" />
-        </Carousel>
-        <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-black/20" />
+      <section className="relative h-[70vh] w-full md:h-[90vh]">
+        {heroImage && (
+           <Image
+              src={heroImage.imageUrl}
+              alt={heroImage.description}
+              fill
+              className="object-cover"
+              priority
+              data-ai-hint={heroImage.imageHint}
+            />
+        )}
+        <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-black/10" />
         <div className="absolute inset-0 flex flex-col items-center justify-center px-4 text-center text-white">
           <h1 className="font-headline text-5xl font-bold !leading-tight drop-shadow-md md:text-7xl">
             A Taste of Tradition
@@ -68,8 +47,8 @@ export default function Home() {
       </section>
 
       {/* About Section */}
-      <section className="container py-20 md:py-32">
-        <div className="grid items-center gap-16 md:grid-cols-2">
+      <section className="container">
+        <div className="grid items-center gap-12 md:grid-cols-2 md:gap-20">
           <div className="order-2 md:order-1">
             <h2 className="font-headline text-4xl font-bold text-primary">
               From Algeria, With Love
@@ -99,7 +78,7 @@ export default function Home() {
       </section>
 
       {/* Gallery Preview Section */}
-      <section className="bg-secondary py-20 md:py-32">
+      <section className="bg-secondary py-20 md:py-28">
         <div className="container">
           <div className="mb-16 text-center">
             <h2 className="font-headline text-4xl font-bold">Our Specialties</h2>
@@ -128,7 +107,7 @@ export default function Home() {
                       </div>
                     )}
                     <div className="p-6">
-                      <h3 className="font-headline text-xl font-bold">{dessert.name}</h3>
+                      <h3 className="text-xl font-bold">{dessert.name}</h3>
                       <p className="mt-2 text-sm text-muted-foreground">{dessert.description}</p>
                     </div>
                   </CardContent>
@@ -145,7 +124,7 @@ export default function Home() {
       </section>
 
       {/* Testimonials Section */}
-      <section className="container py-20 md:py-32">
+      <section className="container pb-20 md:pb-28">
         <div className="mb-16 text-center">
           <h2 className="font-headline text-4xl font-bold">What Our Customers Say</h2>
           <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">
@@ -154,16 +133,14 @@ export default function Home() {
         </div>
         <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
           {testimonials.map((testimonial) => (
-            <Card key={testimonial.id} className="flex flex-col">
-              <CardHeader>
+            <Card key={testimonial.id} className="flex flex-col bg-card">
+              <CardContent className="flex flex-grow flex-col p-8">
                 <div className="flex items-center">
                   {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="h-5 w-5 fill-primary text-primary" />
+                    <Star key={i} className="h-5 w-5 fill-yellow-400 text-yellow-400" />
                   ))}
                 </div>
-              </CardHeader>
-              <CardContent className="flex-grow">
-                <p className="text-lg italic text-foreground">"{testimonial.quote}"</p>
+                <p className="mt-6 flex-grow text-lg italic text-foreground/80">"{testimonial.quote}"</p>
                 <p className="mt-6 font-bold text-primary">- {testimonial.name}</p>
               </CardContent>
             </Card>

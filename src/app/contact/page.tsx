@@ -85,8 +85,8 @@ export default function ContactPage() {
   }, [state, toast, form]);
 
   return (
-    <div className="animate-in fade-in duration-500">
-      <div className="container py-20 md:py-24">
+    <div className="animate-fade-in">
+      <div className="container py-20 md:py-28">
         <div className="mx-auto max-w-4xl">
           <div className="mb-16 text-center">
             <h1 className="font-headline text-5xl font-bold text-primary">
@@ -100,7 +100,7 @@ export default function ContactPage() {
           <div className="rounded-lg border bg-card p-8 shadow-lg">
             <Form {...form}>
               <form action={dispatch} className="space-y-8">
-                <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
+                <div className="grid grid-cols-1 gap-x-8 gap-y-6 md:grid-cols-2">
                   <FormField
                     control={form.control}
                     name="name"
@@ -141,7 +141,7 @@ export default function ContactPage() {
                       </FormItem>
                     )}
                   />
-                <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
+                <div className="grid grid-cols-1 gap-x-8 gap-y-6 md:grid-cols-2">
                   <FormField
                     control={form.control}
                     name="dessert"
@@ -168,7 +168,7 @@ export default function ContactPage() {
                     control={form.control}
                     name="date"
                     render={({ field }) => (
-                      <FormItem className="flex flex-col pt-2">
+                      <FormItem className="flex flex-col">
                         <FormLabel>Desired Date</FormLabel>
                         <Popover>
                           <PopoverTrigger asChild>
@@ -176,16 +176,16 @@ export default function ContactPage() {
                               <Button
                                 variant={"outline"}
                                 className={cn(
-                                  "w-full pl-3 text-left font-normal",
+                                  "w-full justify-start text-left font-normal",
                                   !field.value && "text-muted-foreground"
                                 )}
                               >
+                                <CalendarIcon className="mr-2 h-4 w-4" />
                                 {field.value ? (
                                   format(field.value, "PPP")
                                 ) : (
                                   <span>Pick a date</span>
                                 )}
-                                <CalendarIcon className="ml-auto h-4 w-4 opacity-50" />
                               </Button>
                             </FormControl>
                           </PopoverTrigger>
