@@ -5,7 +5,7 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export function GalleryGrid() {
   return (
-    <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+    <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 lg:gap-8">
       {desserts.map((dessert) => {
         const image = PlaceHolderImages.find((img) => img.id === dessert.imageId);
         return (
@@ -23,9 +23,9 @@ export function GalleryGrid() {
                   />
                 </div>
               )}
-              <div className="p-6">
-                <h3 className="text-xl font-bold">{dessert.name}</h3>
-                <p className="mt-2 text-sm text-muted-foreground">{dessert.description}</p>
+              <div className="p-4 md:p-6">
+                <h3 className="text-lg md:text-xl font-bold">{dessert.name}</h3>
+                <p className="mt-2 text-sm text-muted-foreground line-clamp-2">{dessert.description}</p>
               </div>
             </CardContent>
           </Card>

@@ -36,14 +36,14 @@ function NavLink({ href, label }: { href: string; label: string }) {
 export function Header() {
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container flex h-20 items-center justify-between">
-        <Link href="/" className="flex items-center gap-3">
+      <div className="container flex h-16 md:h-20 items-center justify-between">
+        <Link href="/" className="flex items-center gap-2 md:gap-3">
           <Logo />
-          <span className="font-headline text-2xl font-bold text-primary">
+          <span className="font-headline text-xl md:text-2xl font-bold text-primary">
             Taste of Algeria
           </span>
         </Link>
-        <nav className="hidden items-center gap-6 md:flex">
+        <nav className="hidden items-center gap-6 lg:gap-8 md:flex">
           {navLinks.map((link) => (
             <NavLink key={link.href} {...link} />
           ))}
@@ -56,12 +56,12 @@ export function Header() {
                 <span className="sr-only">Open menu</span>
               </Button>
             </SheetTrigger>
-            <SheetContent side="right">
-              <Link href="/" className="mr-6 flex items-center gap-2">
+            <SheetContent side="right" className="w-[280px] sm:w-[350px]">
+              <Link href="/" className="flex items-center gap-2 mb-8">
                  <Logo />
                 <span className="font-headline text-lg font-bold">Taste of Algeria</span>
               </Link>
-              <nav className="mt-8 flex flex-col gap-6">
+              <nav className="flex flex-col gap-6">
                 {navLinks.map((link) => (
                   <NavLink key={link.href} {...link} />
                 ))}

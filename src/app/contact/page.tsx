@@ -86,21 +86,21 @@ export default function ContactPage() {
 
   return (
     <div className="animate-fade-in">
-      <div className="container py-20 md:py-28">
+      <div className="container py-12 sm:py-16 md:py-20 lg:py-24">
         <div className="mx-auto max-w-4xl">
-          <div className="mb-16 text-center">
-            <h1 className="font-headline text-5xl font-bold text-primary">
+          <div className="mb-10 md:mb-14 text-center">
+            <h1 className="font-headline text-3xl sm:text-4xl md:text-5xl font-bold text-primary">
               Place Your Order
             </h1>
-            <p className="mx-auto mt-4 max-w-3xl text-xl text-muted-foreground">
+            <p className="mx-auto mt-3 md:mt-4 max-w-3xl text-base md:text-lg lg:text-xl text-muted-foreground px-4">
               We would be honored to craft something sweet for your special occasion. Please fill out the form below to begin your custom order inquiry.
             </p>
           </div>
 
-          <div className="rounded-lg border bg-card p-8 shadow-lg">
+          <div className="rounded-lg border bg-card p-6 md:p-8 lg:p-10 shadow-lg">
             <Form {...form}>
-              <form action={dispatch} className="space-y-8">
-                <div className="grid grid-cols-1 gap-x-8 gap-y-6 md:grid-cols-2">
+              <form action={dispatch} className="space-y-6 md:space-y-8">
+                <div className="grid grid-cols-1 gap-x-6 gap-y-6 md:grid-cols-2 md:gap-x-8">
                   <FormField
                     control={form.control}
                     name="name"
@@ -141,7 +141,7 @@ export default function ContactPage() {
                       </FormItem>
                     )}
                   />
-                <div className="grid grid-cols-1 gap-x-8 gap-y-6 md:grid-cols-2">
+                <div className="grid grid-cols-1 gap-x-6 gap-y-6 md:grid-cols-2 md:gap-x-8">
                   <FormField
                     control={form.control}
                     name="dessert"

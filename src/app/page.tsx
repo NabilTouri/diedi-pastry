@@ -18,9 +18,9 @@ const galleryPreviewDesserts = desserts.slice(0, 4);
 
 export default function Home() {
   return (
-    <div className="flex animate-in flex-col gap-16 fade-in duration-500 md:gap-24">
+    <div className="flex animate-in flex-col fade-in duration-500">
       {/* Hero Section */}
-      <section className="relative h-[70vh] w-full md:h-[90vh]">
+      <section className="relative h-[60vh] w-full sm:h-[70vh] md:h-[85vh]">
         {heroImage && (
            <Image
               src={heroImage.imageUrl}
@@ -33,13 +33,13 @@ export default function Home() {
         )}
         <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-black/10" />
         <div className="absolute inset-0 flex flex-col items-center justify-center px-4 text-center text-white">
-          <h1 className="font-headline text-5xl font-bold !leading-tight drop-shadow-md md:text-7xl">
+          <h1 className="font-headline text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold !leading-tight drop-shadow-md max-w-5xl">
             A Taste of Tradition
           </h1>
-          <p className="mt-4 max-w-2xl text-lg drop-shadow-sm md:text-xl">
+          <p className="mt-4 md:mt-6 max-w-2xl text-base sm:text-lg md:text-xl drop-shadow-sm px-4">
             Discover the rich heritage of Algerian sweets, handcrafted with passion.
           </p>
-          <Button asChild className="mt-8" size="lg">
+          <Button asChild className="mt-6 md:mt-8" size="lg">
             <Link href="/gallery">
               Explore Our Desserts <ArrowRight className="ml-2" />
             </Link>
@@ -48,16 +48,16 @@ export default function Home() {
       </section>
 
       {/* About Section */}
-      <section className="container py-16 md:py-24">
-        <div className="grid items-center gap-12 md:grid-cols-2 md:gap-20">
+      <section className="container py-12 sm:py-16 md:py-20 lg:py-24">
+        <div className="grid items-center gap-8 md:gap-12 lg:gap-16 md:grid-cols-2">
           <div className="order-2 md:order-1">
-            <h2 className="font-headline text-4xl font-bold text-primary">
+            <h2 className="font-headline text-3xl sm:text-4xl lg:text-5xl font-bold text-primary">
               From Algeria, With Love
             </h2>
-            <p className="mt-6 text-lg text-muted-foreground">
+            <p className="mt-4 md:mt-6 text-base md:text-lg text-muted-foreground leading-relaxed">
               Our founder, a mother with a deep-rooted passion for her heritage, brings the authentic flavors of traditional Algerian desserts to your table. Each pastry is a story, a memory, and a piece of home, made from cherished family recipes passed down through generations.
             </p>
-            <Button asChild variant="link" className="mt-4 px-0 text-lg">
+            <Button asChild variant="link" className="mt-4 md:mt-6 px-0 text-base md:text-lg">
               <Link href="/about">
                 Read Her Story <ArrowRight className="ml-2" />
               </Link>
@@ -70,7 +70,7 @@ export default function Home() {
                 alt={aboutChefImage.description}
                 width={600}
                 height={800}
-                className="mx-auto aspect-[3/4] rounded-lg object-cover shadow-lg"
+                className="mx-auto aspect-[3/4] rounded-lg object-cover shadow-lg w-full max-w-md md:max-w-none"
                 data-ai-hint={aboutChefImage.imageHint}
               />
             )}
@@ -79,15 +79,15 @@ export default function Home() {
       </section>
 
       {/* Gallery Preview Section */}
-      <section className="bg-secondary py-20 md:py-28">
+      <section className="bg-secondary py-12 sm:py-16 md:py-20 lg:py-24">
         <div className="container">
-          <div className="mb-16 text-center">
-            <h2 className="font-headline text-4xl font-bold">Our Specialties</h2>
-            <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">
+          <div className="mb-10 md:mb-14 text-center">
+            <h2 className="font-headline text-3xl sm:text-4xl lg:text-5xl font-bold">Our Specialties</h2>
+            <p className="mx-auto mt-3 md:mt-4 max-w-2xl text-base md:text-lg text-muted-foreground px-4">
               A glimpse into our collection of handcrafted Algerian delights.
             </p>
           </div>
-          <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
             {galleryPreviewDesserts.map((dessert) => {
               const image = PlaceHolderImages.find(
                 (img) => img.id === dessert.imageId
@@ -107,16 +107,16 @@ export default function Home() {
                         />
                       </div>
                     )}
-                    <div className="p-6">
-                      <h3 className="text-xl font-bold">{dessert.name}</h3>
-                      <p className="mt-2 text-sm text-muted-foreground">{dessert.description}</p>
+                    <div className="p-4 md:p-6">
+                      <h3 className="text-lg md:text-xl font-bold">{dessert.name}</h3>
+                      <p className="mt-2 text-sm text-muted-foreground line-clamp-2">{dessert.description}</p>
                     </div>
                   </CardContent>
                 </Card>
               );
             })}
           </div>
-          <div className="mt-16 text-center">
+          <div className="mt-10 md:mt-14 text-center">
             <Button asChild size="lg">
               <Link href="/gallery">View Full Gallery</Link>
             </Button>
@@ -125,24 +125,24 @@ export default function Home() {
       </section>
 
       {/* Testimonials Section */}
-      <section className="container py-20 md:py-28">
-        <div className="mb-16 text-center">
-          <h2 className="font-headline text-4xl font-bold">What Our Customers Say</h2>
-          <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">
+      <section className="container py-12 sm:py-16 md:py-20 lg:py-24">
+        <div className="mb-10 md:mb-14 text-center">
+          <h2 className="font-headline text-3xl sm:text-4xl lg:text-5xl font-bold">What Our Customers Say</h2>
+          <p className="mx-auto mt-3 md:mt-4 max-w-2xl text-base md:text-lg text-muted-foreground px-4">
             We are proud to share the sweet words from our community.
           </p>
         </div>
-        <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
+        <div className="grid grid-cols-1 gap-6 md:gap-8 md:grid-cols-2 lg:grid-cols-3">
           {testimonials.map((testimonial) => (
             <Card key={testimonial.id} className="flex flex-col bg-card">
-              <CardContent className="flex flex-grow flex-col p-8">
-                <div className="flex items-center">
+              <CardContent className="flex flex-grow flex-col p-6 md:p-8">
+                <div className="flex items-center gap-1">
                   {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="h-5 w-5 fill-yellow-400 text-yellow-400" />
+                    <Star key={i} className="h-4 w-4 md:h-5 md:w-5 fill-yellow-400 text-yellow-400" />
                   ))}
                 </div>
-                <p className="mt-6 flex-grow text-lg italic text-foreground/80">"{testimonial.quote}"</p>
-                <p className="mt-6 font-bold text-primary">- {testimonial.name}</p>
+                <p className="mt-4 md:mt-6 flex-grow text-base md:text-lg italic text-foreground/80 leading-relaxed">"{testimonial.quote}"</p>
+                <p className="mt-4 md:mt-6 font-bold text-primary text-sm md:text-base">- {testimonial.name}</p>
               </CardContent>
             </Card>
           ))}
